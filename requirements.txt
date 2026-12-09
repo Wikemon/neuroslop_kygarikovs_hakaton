@@ -1,9 +1,8 @@
-# Use Python 3.14 for the full notebook environment, including CatBoost.
-catboost==1.2.10
-ipykernel==7.4.0
-ipython==9.18.0
-matplotlib==3.11.2
-numpy==2.5.4
-pandas==3.1.0
-scikit-learn==1.9.1
-sentence-transformers==6.3.0
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+scipy==1.17.0
+ipython
+ipykernel
+jupyter
+matplotlib==3.10.8
